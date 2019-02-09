@@ -1,0 +1,1 @@
+Son zamanların en popüler mesleklerinden olan [sosyal medya uzmanı](https://www.kadirarikan.com/sosyal-medya/sosyal-medya-uzmani-nedir) olmak için linkteki makaleyi okumanızı tavsiye ederim.
